@@ -1,0 +1,60 @@
+[submodule "skills/java/java-audit-skill"]
+	path = skills/java/java-audit-skill
+	url = https://github.com/AuroraProudmoore/java-audit-skill.git
+[submodule "skills/java/audit-skills"]
+	path = skills/java/audit-skills
+	url = https://github.com/RuoJi6/audit-skills.git
+[submodule "skills/php/php-code-audit"]
+	path = skills/php/php-code-audit
+	url = https://github.com/0xShe/PHP-Code-Audit-Skill.git
+[submodule "skills/cloud/cloudflare-security-audit"]
+	path = skills/cloud/cloudflare-security-audit
+	url = https://github.com/cloudflare/security-audit-skill.git
+[submodule "skills/cloud/cloud-vuln-skill"]
+	path = skills/cloud/cloud-vuln-skill
+	url = https://github.com/mouren101/cloud-vuln-skill.git
+[submodule "skills/cloud/linux-vuln-discovery"]
+	path = skills/cloud/linux-vuln-discovery
+	url = https://github.com/fatboyer/linux-vuln-discovery.git
+[submodule "skills/android/android-h1"]
+	path = skills/android/android-h1
+	url = https://github.com/s7safe/android-h1.git
+[submodule "skills/general/pashov-skills"]
+	path = skills/general/pashov-skills
+	url = https://github.com/pashov/skills.git
+[submodule "skills/general/code-audit-skill"]
+	path = skills/general/code-audit-skill
+	url = https://github.com/zhiyuwang720-dev/CodeAuditSkill.git
+[submodule "skills/general/zh-audit-hub"]
+	path = skills/general/zh-audit-hub
+	url = https://github.com/youki992/zh-audit-skills-hub.git
+[submodule "skills/php/php-code-audit-skill"]
+	path = skills/php/php-code-audit-skill
+	url = https://github.com/0xShe/PHP-Code-Audit-Skill.git
+[submodule "skills/general/CodeAuditSkill"]
+	path = skills/general/CodeAuditSkill
+	url = https://github.com/zhiyuwang720-dev/CodeAuditSkill.git
+[submodule "skills/general/zh-audit-skills-hub"]
+	path = skills/general/zh-audit-skills-hub
+	url = https://github.com/youki992/zh-audit-skills-hub.git
+[submodule "skills/php/php-audit"]
+	path = skills/php/php-audit
+	url = https://github.com/0xShe/PHP-Code-Audit-Skill.git
+[submodule "skills/cloud/cloudflare"]
+	path = skills/cloud/cloudflare
+	url = https://github.com/cloudflare/security-audit-skill.git
+[submodule "skills/cloud/cloud-vuln"]
+	path = skills/cloud/cloud-vuln
+	url = https://github.com/mouren101/cloud-vuln-skill.git
+[submodule "skills/cloud/linux-vuln"]
+	path = skills/cloud/linux-vuln
+	url = https://github.com/fatboyer/linux-vuln-discovery.git
+[submodule "skills/general/pashov"]
+	path = skills/general/pashov
+	url = https://github.com/pashov/skills.git
+[submodule "skills/general/code-audit"]
+	path = skills/general/code-audit
+	url = https://github.com/zhiyuwang720-dev/CodeAuditSkill.git
+[submodule "skills/general/zh-hub"]
+	path = skills/general/zh-hub
+	url = https://github.com/youki992/zh-audit-skills-hub.git
