@@ -3,7 +3,7 @@
 > 汇聚全球优秀代码审计 Skill 集合 —— 一站式安全审计技能库
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/360AlphaLab/awesome-code-audit-skills/pulls)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/YOUR_USERNAME/awesome-code-audit-skills/pulls)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ---
@@ -62,7 +62,7 @@
 
 ```bash
 # 克隆本仓库
-git clone https://github.com/360AlphaLab/awesome-code-audit-skills.git
+git clone https://github.com/YOUR_USERNAME/awesome-code-audit-skills.git
 
 # 进入项目
 cd awesome-code-audit-skills
@@ -126,13 +126,13 @@ git push origin main
 
 ## ⭐ Star 历史
 
-[![Star History Chart](https://api.star-history.com/svg?repos=360AlphaLab/awesome-code-audit-skills&type=Date)](https://star-history.com/#360AlphaLab/awesome-code-audit-skills&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=YOUR_USERNAME/awesome-code-audit-skills&type=Date)](https://star-history.com/#YOUR_USERNAME/awesome-code-audit-skills&Date)
 
 ---
 
 ## 📄 许可证
 
-MIT License © 2026 [360 AlphaLab](https://github.com/360AlphaLab)
+MIT License © 2026 [360 AlphaLab](https://github.com/YOUR_USERNAME)
 
 ---
 
