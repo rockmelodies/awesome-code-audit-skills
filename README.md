@@ -126,7 +126,9 @@ git push origin main
 
 ## ⭐ Star 历史
 
-[![Star History Chart](https://api.star-history.com/svg?repos=awesome-code-audit-skills&type=Date)](https://star-history.com/#awesome-code-audit-skills&Date)
+<a href="https://star-history.com/#rockmelodies/awesome-code-audit-skills&Date">
+  <img src="https://api.star-history.com/svg?repos=rockmelodies/awesome-code-audit-skills&type=Date" alt="Star History Chart" width="600" />
+</a>
 
 ---
 
